@@ -3,3 +3,6 @@ thislist = ['apple', 'banana', 'mango', 'cherry']
 
 thislist.append('jumbo')
 print(thislist)
+
+del thislist[1]
+print(thislist)
