@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="">
+  <style>
+    .f1{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .f2{
+      margin-left:120px;
+    }
+    
+    .f3{
+      margin-left:270px;
+    }
+
+    label{
+      display: inline-block;
+      margin-right: 10px;
+      width:190px;
+      
+    }
+
+    .dd .ss{
+      width: 110px;
+      
+    }
+    .dd #tr{
+      margin-left: -70px;
+      
+    }
+
+    div input {
+      margin-top: 10px;
+    }
+
+    .d1 .dd{
+      width:30px;
+    }
+
+    form{
+      border:solid 2px;
+      padding:80px;
+      
+      height: 500px;
+    }
+
+
+
+
+
+
+
+  </style>
+</head>
+<body>
+ 
+    
+    
+
+  <form action="" target="_blank" target="forms" class="f1">
+    <h1>Account Information</h1>
+        <div>
+          <label for="name">Name: </label>
+          <input type="text" name="name" id="name" required>
+        </div>
+
+        <div>
+          <label for="password" aria-label="password">Password: </label>
+          <input type="password" name="password" id="password" required>
+        </div>
+
+        <div>
+          <label for="con-password">Confirm password: </label>
+          <input type="password" name="confirm-password" id="con-password" required>
+        </div>
+
+        <div>
+          <label for="email">Email Address: </label>
+          <input type="password" name="email" id="email" required>
+        </div>
+
+        
+      
+
+      <h1>Contact Info</h1>
+      <div class="f2">
+        <div>
+          <label for="province">State or Province: </label>
+          <select id="province" required>
+            <option >Select Province: </option>
+            <option>Western</option>
+            <option>Eastern</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="zip">Zip: </label>
+          <input name="zip" id="zip" required>
+        </div>
+
+        <div class="d1">
+          <label for="gender">Gender: </label>
+
+          <input type="radio" name="gender" id="fe" checked>
+          <label for="fe" class="dd">Female</label>  
+
+          <input type="radio" name="gender" id="ma" >
+          <label for="ma"> Male</label>
+        </div>
+
+      </div>
+
+      <h1>Misc. Info</h1>
+
+      <div class="f3">
+        <div>
+          <label for="income">Annual House Hold Income: </label>
+          <select id="income">
+            <option>$500</option>
+            <option>$1000</option>
+            <option>$10000</option>
+          </select>
+        </div>
+
+        <div class="dd">
+          <label for="Interest">Interest: </label>
+
+          <input type="checkbox" id="sh" required>
+          <label for="sh" class="ss">Shopping Fashion</label>
+
+          <input type="checkbox" id="sp" required>
+          <label for="sp" class="ss">Sports</label>
+
+          <input type="checkbox" id="tr" required>
+          <label for="tr" class="">Travel</label> 
+        </div>
+
+        <input type="submit" value="SUBMIT">
+        <input type="reset" value="RESET">
+
+      </div>
+  </form>
+
+
+
+
+
+
+</body>
+</html>

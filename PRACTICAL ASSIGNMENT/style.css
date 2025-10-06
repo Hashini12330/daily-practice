@@ -1,0 +1,91 @@
+
+#name{
+    margin-left: 100px;
+    color: rgba(127, 255, 212, 0.63);
+}
+
+body{
+    background-color: rgba(165, 42, 42, 0.329);
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/*Desktop version*/
+.container{
+    width:1200px;
+    margin: auto;
+    
+}
+
+/*Mobile vertion*/
+@media (max-width: 768px){
+    .container{
+        width:95%;  /* Adjust width for smaller screens */
+    }
+}
+
+/*stack element vertically*/
+@media (max-width: 768px){
+    .row{
+        flex-direction:column;
+    }
+}
+
+/*image responsive*/
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/*adjust font and buttons*/
+@media (max-width:768px){
+    body{
+        font-size: 16px;    /*smaller font for mobile*/
+    }
+}
+    button{
+        width:100%; /*full width buttons*/
+    }
+
+h3{
+    margin-left: 60px;
+    color: rgb(207, 117, 13);
+    font-size: 20px;
+}
+
+ul{
+    margin-left:70px;
+    font-size: 18px;
+}
+
+.detail{
+    font-size: 18px;
+    margin-left: 90px;
+}
+
+.me{
+    display: flex;
+    align-items: center;
+    gap:20px;
+    margin-left: 200px;
+    margin-right: 200px;
+
+}
+
+img{
+    width: 200px;
+}
+.me p{
+    font-size: 20px;
+    text-indent: 80px;
+}
+
+body{
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border: thick solid rgb(207, 117, 13);
+    border-radius: 5vh;
+    
+}
