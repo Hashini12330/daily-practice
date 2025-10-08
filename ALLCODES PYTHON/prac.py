@@ -587,3 +587,39 @@ thislist = ['apple', 'banana', 'mango', 'cherry','kiwi','melon']
 #     print(thislist[i])
 #     i += 1  
 #####################################################################################
+
+
+# # output 23
+# val = 12 - 4 + 4 / 2
+# print(int(val/3) + float(val * 2))
+
+
+# # 225.0
+# fee_per_day = 10
+# day_late = 25
+# discount = 10
+
+# late_fee = fee_per_day * day_late
+
+# if late_fee <= 250:
+#     late_fee = late_fee - (late_fee * discount/100)
+#     print("the final fee: ", late_fee)
+
+
+# # output 8.0
+# val = 2 * (8 - 4) / 2 - 1
+# print(float(val*3)- int(val/2))
+
+
+# # 160.0
+# fee_per_day = 50
+# day_late = 4
+# discount = 20
+
+# late_fee = fee_per_day * day_late
+
+# if late_fee < 350:
+#     late_fee = late_fee - (late_fee * discount/100)
+#     print("the final fee: ", late_fee)
+
+

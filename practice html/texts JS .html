@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <button onclick="alert('hello')">click me</button> -->
+    
+
+    <!-- <button type="button" onclick="document.getElementById('demo').textContent= Date()">Click me to display data</button>
+    <div id="demo"></div> -->
+
+    <!-- <h1 id="i01">change heading</h1> -->
+
+    <!-- <img src="images/img.jpg" id="my_img"> -->
+
+    <!-- -->
+        <!-- <p id="para">A paragraph change</p>
+        <button try="button" onclick="para_change()">try it</button> -->
+    <!--  -->
+
+    <!-- <div id="math"></div> -->
+
+    <!-- <p id="t1" style="margin-left:50px;"></p> -->
+
+    <!-- <p id="t2"></p> -->
+
+    <!-- <p id="t3"></p> -->
+
+    <!-- <p id="t4"></p> -->
+
+    <!-- <p id="t5"></p> -->
+
+    <!-- <p id="t6"></p> -->
+
+    <!-- <p id="t7"></p> -->
+
+    <!-- <p id="t8"></p> -->
+
+    <!-- <p id="t9"></p> -->
+
+    <!-- <p id="t10"></p> -->
+
+    <!-- <p id="t11"></p> -->
+
+    <!-- <p id="t12"></p> -->
+
+    <!-- <p id="t13"></p> -->
+
+    <!-- <p id="t14"></p> -->
+    
+    <!-- <p id="t15"></p> -->
+    
+    <!-- <p id="t16"></p> -->
+
+    
+    <!-- only this use not js-->
+    <!-- <h1 onclick="this.innerHTML = (this.innerHTML === 'Click me')? 'Oops!' : 'Click me'" >Click me</h1> -->
+    <!--  -->
+     
+    <!--Search q1-->
+    <!-- <h1 onclick="changeText(this)">Click me</h1> -->
+    
+
+
+
+
+
+    <script>
+
+        //////////////////        
+        // //method 01
+        // let element = document.getElementById('i01');        // for multiple we need to use " let element "  
+        // element.innerHTML = "New heading"                           //let element = document.getElementById('i01');
+        //                                                             //  element.innerHTML = "New heading";
+        //                                                             //  element.style.color = "blue";
+        // method 02                                                            //  element.style.fontSize = "24px";     like this  
+        // document.getElementById('i01').innerHTML ="new header"
+        ///////////////////
+
+
+
+        // // change html attribute
+        // document.getElementById("my_img").src = "images/img1.jpg"
+
+
+        ///////////////////////////////////////////// use with button
+        // function para_change(){
+        //     document.getElementById("para").innerHTML = "para changed"
+        // }
+        /////////////////////////////////////////////
+
+        //////////////////////////////////////////////////////////////////////////////////////////
+        // // function
+        // function myFunction(a, b){
+        //     return a * b;
+        // }
+        // document.getElementById("math").innerHTML = myFunction(4,5);
+
+        // //
+        // function v(a,b){
+        //     return a / 2;
+        //     document.getElementById("t1").innerHTML =v(10,4);
+        // }
+        
+        
+        // //instead we can use like this
+        // function v(a, b) {
+        // let result = a / 2;
+        // document.getElementById("t1").innerHTML = result;  // Update the page here
+        // }
+
+        // // Call the function
+        // v(10, 2);
+        //////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+        // //
+        // let x = 2;
+        // let y = 5;
+        // let any = x * y
+
+        // document.getElementById("t2").textContent = "Multiply number: " + any; 
+
+
+        // //
+        // let age = 22;
+        // let name = "Kamal";
+        // let full = "name: "+ name + " and age: " + age
+
+        // document.getElementById("t3").innerHTML = full;
+
+
+        /////////////////////////////////////////////////////////////////////////////////
+        // // if function
+        // let raining = false;
+
+        // function bring(){
+        //     document.getElementById("t4").textContent = "Bring umbrella ";
+        // }
+
+        // function enjoy(){
+        //     document.getElementById("t4").textContent = "Enjoy the day"
+        // }
+
+        // if (raining){
+        //     bring();
+        // }
+
+        // else{
+        //     enjoy();
+        // }
+
+            // // or directly this part can use
+
+            //         if (raining){
+            //             document.getElementById("t4").textContent = "Bring Umbrella";
+            //         }
+
+        
+        //////////////////////////////////////////////////////////////////////////////////
+
+
+        // //////////////////////////////////////////////
+        // // 1 method to represent object (Object literal)
+        // let cat = {
+        //     sound: "meow",
+        //     age: "8",
+        //     name: "kitty"
+        // };
+
+        // document.getElementById("t5").textContent = "Hello "+ cat.name + " his age: "+ cat.age + " and his sound: "+ cat.sound
+
+
+        // // 2 method to represent object (constructor function)
+        // function Cat(name){
+        //     this.name = name;
+        //     this.sound = "meow" ;
+        //     this.age = 5;
+        // }
+
+        // let fluffy = new Cat("Fluffy");
+        // let kitty = new Cat("Kitty")
+
+        // document.getElementById("t6").innerHTML = "name of cat: "+  fluffy.name + " <br> and age: "+fluffy.age + "<br>his sound: "+fluffy.sound
+        // document.getElementById("t7").innerHTML = "name of cat: "+ kitty.name + "<br> and age: " + kitty.age + "<br> his sound: "+kitty.sound
+
+
+        // // or
+
+        // function Cat(name, sound, age){
+        //     this.name = name;
+        //     this.sound = sound ;
+        //     this.age = age;
+        // }
+
+        // let fluffy = new Cat("Fluffy", "meow", 8);
+        // let kitty = new Cat("Kitty", "meow", 7)
+
+
+        
+
+        // // 3 method to represent object (Anonymous constructor function)
+        // let whisker = new function(){
+        //     this.name = "Whisker"
+        //     this.sound = "meow"
+        // }
+
+        // let whisk = new function(){
+        //     this.name = "Whisk"
+        //     this.sound = "meow"
+        // }
+
+        // document.getElementById("t8").innerHTML = "name of cat: "+whisker.name + "<br>his sound: "+whisker.sound
+        // document.getElementById("t9").innerHTML = "name of cat: "+whisk.name + "<br>his sound: "+whisk.sound
+
+
+
+        //////////////////////////////////////////////
+        
+
+        // // treat like this
+
+        // let x = 4 + " 16" + " Volvo" + 16 + 4; 
+        // let y = 16 + 4 + " Volvo " + "16" + "4 "    
+
+        // document.getElementById("t10").innerHTML = x
+        // document.getElementById("t11").innerHTML = y
+
+
+        // // quotation marks usage
+        // let answer = "Volvo";
+        // let answers = "volvo 'gemini'";
+
+        // document.getElementById("t12").textContent = answers;
+
+
+
+        // // to print decimal points
+        // let x = 34.00;
+        // document.getElementById("t13").textContent = x.toFixed(2);
+
+        
+        // // to print zeros 00000000
+        // let x = 12e5;
+        // let y = 12e-5;
+
+        // document.getElementById("t14").textContent = x;
+        // document.getElementById("t15").textContent = y;
+
+    /////////////////////////////////////////////////////////////////////////////////////
+        // // boolean
+        // let x = 5;
+        // let y = 5;
+        // let z = 6;
+        // document.getElementById("t16").textContent = (x == y);
+    /////////////////////////////////////////////////////////////////////////////////////
+        
+    //////////////////////////////////////////////
+    // // search q1 
+    // function changeText(i){
+    //     i.innerHTML = 'Oops!';
+    // }
+    /////////////////////////////////////////////
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
